@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Diego Muñoz — CV</title>
+  <style>
+    :root{
+      --bg:#f6f8fa;
+      --card:#ffffff;
+      --accent:#0b74de;
+      --muted:#6b7280;
+      --glass: rgba(11,116,222,0.08);
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    body{
+      margin:0;
+      background: linear-gradient(180deg, #eef4ff 0%, var(--bg) 100%);
+      color:#111827;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      padding:32px;
+    }
+    .container{
+      max-width:900px;
+      margin:0 auto;
+      display:grid;
+      grid-template-columns: 1fr 320px;
+      gap:24px;
+      align-items:start;
+    }
+    header.card{
+      grid-column: 1 / -1;
+      background:var(--card);
+      border-radius:12px;
+      padding:20px;
+      box-shadow: 0 6px 20px rgba(16,24,40,0.06);
+      display:flex;
+      align-items:center;
+      gap:18px;
+    }
+    .avatar{
+      width:88px;
+      height:88px;
+      border-radius:12px;
+      background:var(--glass);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-weight:700;
+      font-size:28px;
+      color:var(--accent);
+      flex-shrink:0;
+    }
+    h1{ margin:0; font-size:22px; }
+    p.lead{ margin:6px 0 0; color:var(--muted); }
+    main.card, aside.card{
+      background:var(--card);
+      border-radius:12px;
+      padding:18px;
+      box-shadow: 0 6px 20px rgba(16,24,40,0.04);
+    }
+    section + section{ margin-top:14px; }
+    h2{
+      font-size:14px;
+      margin:0 0 10px 0;
+      color:var(--accent);
+      text-transform:uppercase;
+      letter-spacing:0.08em;
+    }
+    .contact-list, .skills-list, .prog-list{
+      list-style:none;
+      padding:0;
+      margin:0;
+      display:flex;
+      flex-direction:column;
+      gap:8px;
+    }
+    .contact-list li{ color:var(--muted); font-size:14px; }
+    .badge{
+      display:inline-block;
+      padding:6px 10px;
+      border-radius:999px;
+      background:var(--glass);
+      color:var(--accent);
+      font-weight:600;
+      font-size:13px;
+    }
+    .skill-grid{
+      display:grid;
+      grid-template-columns:repeat(2, minmax(0,1fr));
+      gap:8px;
+    }
+    .skill-item{
+      background:#f3f6fb;
+      padding:8px 10px;
+      border-radius:8px;
+      font-size:13px;
+      color:#0f1724;
+    }
+    .job{
+      border-left:3px solid rgba(11,116,222,0.12);
+      padding:10px 14px;
+      border-radius:6px;
+      background:linear-gradient(180deg, rgba(11,116,222,0.02), transparent);
+    }
+    .muted{ color:var(--muted); font-size:14px; }
+    footer{
+      grid-column: 1 / -1;
+      text-align:center;
+      color:var(--muted);
+      font-size:13px;
+      margin-top:18px;
+    }
+
+    /* Responsive */
+    @media (max-width:900px){
+      .container{ grid-template-columns: 1fr; padding:0 12px; }
+      aside.card{ order:2; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container" role="main">
+    <header class="card" aria-label="Cabecera del currículum">
+      <div class="avatar" aria-hidden="true">DM</div>
+      <div>
+        <h1>Diego Muñoz</h1>
+        <div class="muted">TÉCNICO DE SMR · Guadalajara</div>
+        <p class="lead">
+          Soy una persona con mucho conocimiento sobre informática y con actitud activa y muchas ganas de aprender más.
+          Busco una empresa que me ofrezca oportunidad de desarrollo profesional utilizando conocimientos en sistemas operativos,
+          redes básicas y mantenimiento de hardware y software.
+        </p>
+      </div>
+      <div style="margin-left:auto; text-align:right;">
+        <span class="badge">Técnico SMR</span>
+      </div>
+    </header>
+
+    <main class="card" aria-label="Contenido principal">
+      <section aria-labelledby="experiencia">
+        <h2 id="experiencia">Experiencia</h2>
+
+        <div class="job" style="margin-bottom:10px;">
+          <strong>Empresa Ordenadores Ocasión — Guadalajara</strong>
+          <div class="muted">Enero — Febrero 2025</div>
+          <p style="margin-top:8px;">Técnico de SMR. Mantenimiento y reparación de equipos, diagnosis y soporte.</p>
+        </div>
+
+        <div class="job">
+          <strong>Otras prácticas / tareas</strong>
+          <div class="muted">(Proyectos personales y formación práctica)</div>
+          <p style="margin-top:8px;">
+            Montaje y mantenimiento de ordenadores personales. Instalación y configuración de sistemas operativos (Windows, Linux).
+            Reparación y sustitución de componentes de hardware. Optimización y actualización de equipos.
+          </p>
+        </div>
+      </section>
+
+      <section aria-labelledby="formacion">
+        <h2 id="formacion">Formación</h2>
+
+        <div style="margin-bottom:10px;">
+          <strong>I.E.S. Brianda de Mendoza — Guadalajara</strong>
+          <div class="muted">2024 — 2025 · Ciclo Formativo de Grado SMR</div>
+        </div>
+
+        <div>
+          <strong>Diocesano Cardenal Cisneros — Guadalajara</strong>
+          <div class="muted">2016 — 2023 · ESO</div>
+        </div>
+      </section>
+
+      <section aria-labelledby="habilidades">
+        <h2 id="habilidades">Habilidades</h2>
+        <ul class="skills-list skill-grid" aria-hidden="false">
+          <li class="skill-item">Montaje y mantenimiento de PCs</li>
+          <li class="skill-item">Instalación de sistemas operativos</li>
+          <li class="skill-item">Diagnóstico y reparación de hardware</li>
+          <li class="skill-item">Optimización y actualización de equipos</li>
+          <li class="skill-item">Soporte técnico y trabajo en equipo</li>
+          <li class="skill-item">Gestión de activos</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="perfil">
+        <h2 id="perfil">Perfil personal</h2>
+        <p class="muted">
+          Persona con actitud proactiva, ganas de aprender y desarrollarse profesionalmente en el área de sistemas y mantenimiento informático.
+        </p>
+      </section>
+    </main>
+
+    <aside class="card" aria-label="Información lateral / contacto">
+      <section aria-labelledby="contacto">
+        <h2 id="contacto">Contacto</h2>
+        <ul class="contact-list">
+          <li>📞 <strong>+34 675 69 54 54</strong></li>
+          <li>✉️ <strong>diegomunz11@gmail.com</strong></li>
+          <li>📍 Guadalajara, España</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="programas" style="margin-top:12px;">
+        <h2 id="programas">Programas / Herramientas</h2>
+        <ul class="prog-list">
+          <li class="muted">Word · Excel · Outlook · PowerPoint</li>
+          <li class="muted">Visual Studio Code · VirtualBox / VMWare</li>
+          <li class="muted">Canva</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="idiomas" style="margin-top:12px;">
+        <h2 id="idiomas">Idiomas</h2>
+        <p class="muted">Inglés (nivel no especificado)</p>
+      </section>
+
+      <section aria-labelledby="otros" style="margin-top:12px;">
+        <h2 id="otros">Otras</h2>
+        <p class="muted">Comunicación efectiva, resolución de problemas y trabajo en equipo.</p>
+      </section>
+    </aside>
+
+    <footer>
+      CV generado a partir del archivo subido. :contentReference[oaicite:1]{index=1}
+    </footer>
+  </div>
+</body>
+</html>
